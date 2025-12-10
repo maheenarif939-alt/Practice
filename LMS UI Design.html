@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dahboard JS</title>
+</head>
+<style>
+    *{
+        padding: 0px;
+        margin:0px;
+        box-sizing: border-box;
+    }
+    .main{
+        display: grid;
+        height: 100vh;
+        grid-template-columns: 300px 1fr;
+        grid-template-rows: 80px 1fr;
+    }
+    
+.nav {
+      display: grid;
+      grid-template-columns: 1fr 100px; 
+      align-items: center;
+      background: #1e1e1e;
+      padding: 10px 20px;
+    }
+
+    .left-box {
+      background: #333;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      width: 200px;
+    }
+
+    .profile {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+    background-color: rgb(0, 232, 249);
+
+    }
+
+
+     .sidebar {
+      display: grid;
+      grid-row:1/2 ;
+      grid-column: 1/2;
+      grid-template-rows: 80px 60px 60px 60px 1fr; 
+      gap: 15px;
+      width: 300px;
+      height: 100vh;
+      background: #383737;
+      padding: 15px;
+    }
+
+    .bar {
+      background: #1d1d1d;
+      border-radius: 8px;
+    }
+
+ .content{
+        background-color: rgb(0, 232, 249);
+        grid-row: 2/3;
+        grid-column: 2/3;
+        display: grid;
+    }
+    
+    .first{
+        display: grid;
+        padding: 30px;
+        grid-template-columns: 220px 220px 220px 220px;
+        grid-template-rows: 120px 160px 160px;
+        gap: 10px;
+    
+    }
+    .box1{
+        background-color: darkcyan;
+        grid-row: 1/2;
+        grid-column: 1/2;
+        justify-content: center;
+        align-content: center;
+    }
+    .box2{
+       background-color: rgb(3, 71, 71);
+        grid-row: 1/2;
+        grid-column: 2/3;
+          justify-content: center;
+        align-content: center;
+    }
+    .box3{
+        background-color: rgb(3, 49, 49);
+        grid-row: 1/2;
+        grid-column: 3/4;
+          justify-content: center;
+        align-content: center;
+    }
+    .box4{
+        background-color: darkcyan;
+        grid-row: 1/2;
+        grid-column: 4/5;
+          justify-content: center;
+        align-content: center;
+    }
+
+    .box5{
+        background-color: cadetblue;
+        grid-column: 1/4;
+        grid-row: 2/3;
+        background-image: url(chart.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .box6{
+        background-color: rgb(7, 93, 96);
+        grid-column: 4/5;
+        grid-row: 2/3;
+        background-image: url(CHART2.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .box7{
+        background-color: rgb(6, 80, 80);
+        grid-row: 3/4;
+        grid-column: 1/2;
+    }
+
+    .box8{
+        background-color: cadetblue;
+        grid-column: 2/4;
+        grid-row: 3/4;
+    }
+    .box9{
+        background-color: rgb(7, 93, 96);
+        grid-column: 4/5;
+        grid-row: 3/4;
+    }
+
+</style>
+<body>
+    
+<div class="main">
+
+        <div class="nav">
+             <div class="left-box">JS COURSE</div>
+            <div class="profile"><h3 style="color: rgb(7, 89, 112);text-align:center ;margin-top: 10PX;">H</h3></div>
+        </div>
+        
+        <div class="sidebar">
+             <div class="bar"> <h1 style="color: aliceblue;text-align:center ;margin-top: 20PX;">LMS</h1></div>
+             <div class="bar"><h3 style="color: aliceblue;text-align:center ;margin-top: 20PX;">COURSE OUTLINE</h3></div>
+             <div class="bar"><h3 style="color: aliceblue;text-align:center ;margin-top: 20PX;">ASSIGNMENTS</h3></div>
+             <div class="bar"><h3 style="color: aliceblue;text-align:center ;margin-top: 20PX;">PROJECTS</h3></div>
+             <div></div>
+           
+        </div>
+
+    <div class="content">
+
+        <div class="first">
+            <div class="box1"><h3 style="color: aliceblue;text-align:center ;margin-top: 0PX;">HTML/CSS</h3>
+            <p style="color: aliceblue;text-align:center ;margin-top: 20PX;">Learn Now</p>
+            </div>
+
+            <div class="box2">
+                <h3 style="color: aliceblue;text-align:center ;margin-top: 0PX;">REACT</h3>
+            <p style="color: aliceblue;text-align:center ;margin-top: 20PX;">Learn Now</p>
+            </div>
+
+            <div class="box3">
+                <h3 style="color: aliceblue;text-align:center ;margin-top: 0PX;">NODE.JS</h3>
+            <p style="color: aliceblue;text-align:center ;margin-top: 20PX;">Learn Now</p>
+            </div>
+
+            <div class="box4">
+                <h3 style="color: aliceblue;text-align:center ;margin-top: 0PX;">EXPRESS.JS</h3>
+            <p style="color: aliceblue;text-align:center ;margin-top: 20PX;">Learn Now</p>
+            </div>
+ 
+
+            <div class="box5"></div>
+            <div class="box6"></div>
+
+
+            <div class="box7"></div>
+            <div class="box8"></div>
+            <div class="box9"></div>
+
+
+        </div>
+    </div>
+
+       
+</div>
+</body>
+</html>

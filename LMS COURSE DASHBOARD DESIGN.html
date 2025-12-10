@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative LMS - Computer & IT Courses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-grey-500 text-black min-h-screen">
+
+<!-- Professional Header -->
+  <header class="w-full bg-black text-white border-b border-red-700">
+    <div class="max-w-7xl mx-auto grid grid-cols-12 items-center h-16 px-4 gap-4">
+
+      <!-- Logo -->
+      <div class="col-span-3 md:col-span-2">
+        <h1 class="font-bold text-lg text-red-600 tracking-wide">CREATIVE LMS</h1>
+      </div>
+
+      <!-- Navigation  -->
+      <nav class="hidden md:grid md:col-span-4 grid-cols-3 text-center font-medium">
+        <a href="#" class="hover:text-red-500">Dashboard</a>
+        <a href="#" class="hover:text-red-500">Categories</a>
+        <a href="#" class="hover:text-red-500">Certificate</a>
+      </nav>
+
+      <!-- Search Bar -->
+      <div class="col-span-4 md:col-span-3">
+        <input type="text" placeholder="Search courses..."
+          class="w-full px-4 py-2 text-black focus:ring-2 focus:ring-red-600"/>
+      </div>
+
+      <!-- Action Button -->
+      <div class="hidden md:block md:col-span-2 text-right">
+        <a href="#" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2  text-sm font-medium">
+          My Courses
+        </a>
+      </div>
+
+      <!-- Profile -->
+      <div class="col-span-5 md:col-span-1 grid grid-cols-2 items-center gap-2">
+        <img src="img/avatar.png" alt="Profile"
+             class="w-10 h-10 rounded-full border-2 border-red-600"/>
+        <span class="text-sm font-medium">Hafsah.</span>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Layout -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-1 md:grid-cols-[260px_auto] gap-6">
+
+    <!-- Sidebar -->
+    <div class=" md:block h-fit bg-black text-white p-4 border border-red-700 ">
+      <nav class="grid gap-2 text-sm font-medium">
+        <a class="px-3 py-2 bg-red-600 text-white" href="#">Dashboard</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Courses</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Assignments</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Grades</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Progress</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Lecture Schedule</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Messages</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Studied Courses</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Notes</a>
+        <a class=" px-3 py-2 hover:bg-red-700" href="#">Settings</a>
+        <button class="mt-4 w-full  border border-red-500 px-3 py-2 hover:bg-red-700">Logout</button>
+      </nav>
+    </div>
+
+    <!-- Main -->
+    <main class="space-y-8">
+      
+      <!-- Title row -->
+      <div class="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-2 items-center">
+        <div>
+          <h1 class="text-2xl font-bold text-red-600 tracking-tight">Computer & IT Courses</h1>
+          <p class="text-sm text-gray-400">Browse and enroll in the latest technology courses.</p>
+        </div>
+        <div class="text-right hidden sm:block">
+          <a href="#" class="inline-block  bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700">+ Enroll New</a>
+        </div>
+      </div>
+
+      <!-- Courses Grid -->
+      <section class="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 ">
+
+        <!-- Card 1 -->
+        <div class="relative border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/wb.jpg" alt="Web Development" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Web Development</h3>
+            <p class="text-sm text-gray-600">Learn HTML, CSS, JS & frameworks.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500 text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2-->
+        <div class="relative border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-semibold px-2 py-1 border-2 border-white">NEW</span>
+          <img src="img/ai.jpg" alt="AI" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Artificial Intelligence</h3>
+            <p class="text-sm text-gray-600">Explore AI, ML & neural networks.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500  text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="relative border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/data.jpg" alt="Data Science" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Data Science</h3>
+            <p class="text-sm text-gray-600">Python, R, and big data tools.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500  text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="relative  border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/cybersecurity .png" alt="Cybersecurity" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Cybersecurity</h3>
+            <p class="text-sm text-gray-600">Ethical hacking & defense.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500 text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="relative border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <span class="absolute top-2 left-2 bg-white text-red-500 text-xs font-semibold px-2 py-1 border-2 border-red-700">POPULAR</span>
+          <img src="img/cloud.jpg" alt="Cloud Computing" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Cloud Computing</h3>
+            <p class="text-sm text-gray-600">AWS, Azure & Google Cloud.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500 text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="relative  border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/net.jpg" alt="Networking" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Computer Networking</h3>
+            <p class="text-sm text-gray-600">Routing, switching & protocols.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500  text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="relative border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/mob.png" alt="Mobile Development" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Mobile Development</h3>
+            <p class="text-sm text-gray-600">iOS & Android apps with Flutter.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500  text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="relative  border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/dbms.png" alt="Database Systems" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Database Systems</h3>
+            <p class="text-sm text-gray-600">SQL, NoSQL & database design.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500 text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="relative  border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/bc.jpg" alt="Blockchain" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Blockchain</h3>
+            <p class="text-sm text-gray-600">Learn blockchain & smart contracts.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500 text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="relative  border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/se.jpg" alt="Software Engineering" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Software Engineering</h3>
+            <p class="text-sm text-gray-600">Agile, testing & design patterns.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500 text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 11 -->
+        <div class="relative border border-gray-200 overflow-hidden bg-white hover:shadow-lg hover:shadow-red-300 transition">
+          <img src="img/gd.png" alt="Game Development" class="w-full h-40 object-cover">
+          <div class="p-4 space-y-2">
+            <h3 class="font-semibold">Game Development</h3>
+            <p class="text-sm text-gray-600">Unity & Unreal Engine basics.</p>
+            <div class="grid grid-cols-2 text-sm pt-2">
+              <button class="text-red-600 hover:text-black">View</button>
+              <button class="justify-self-end px-3 py-1 border border-red-500  text-xs hover:bg-red-600 hover:text-white">Add</button>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+
+</body>
+</html>
